@@ -1,0 +1,6 @@
+{
+  "name": "آواپرواز | رزرو آنلاین بلیط هواپیما",
+  "description": "فروش آنلاین و فوری بلیط هواپیما برای پروازهای داخلی و خارجی با تضمین شفافیت قیمت و پشتیبانی ۲۴ ساعته.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
